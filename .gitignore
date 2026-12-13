@@ -1,0 +1,12 @@
+node_modules
+.next
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+
+.vercel
+.env*
+.next-pages
+out
+.vercel
+.pages-build
