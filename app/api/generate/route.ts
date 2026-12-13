@@ -167,7 +167,7 @@ async function handle(request: Request): Promise<Response> {
 
   if (process.env.MOCK_GENERATE !== "1" && !process.env.ANTHROPIC_API_KEY) {
     return NextResponse.json(
-      { error: "ANTHROPIC_API_KEY가 없습니다. .env.local에 키를 넣고 서버를 다시 켜주세요." },
+      { error: "ANTHROPIC_API_KEY가 없습니다. 로컬은 .env.local, 배포본은 Vercel 환경변수에 키를 넣어주세요." },
       { status: 500 },
     );
   }
